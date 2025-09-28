@@ -1,0 +1,8 @@
+SOCIAL MEDIA ANALYTICS - INSIGHTS REPORT (CSV-Based)
+============================================================
+
+KEY INSIGHTS:
+1. Best performing platform: TikTok (avg 597 engagement)
+2. Best content type: photo (avg 590 engagement)
+3. Peak posting hour: 4:00
+4. User activity rate: 99.6% (996/1000)

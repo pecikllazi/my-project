@@ -1,0 +1,6 @@
+platform,likes_count_mean,likes_count_sum,likes_count_std,comments_count_mean,comments_count_sum,shares_count_mean,shares_count_sum,views_count_mean,views_count_sum,engagement_rate_mean,post_id_count
+Facebook,509.53,506469,286.54,49.66,49362,25.57,25418,4987.72,4957798,7.26,994
+Instagram,512.25,499444,286.74,49.93,48682,24.03,23430,5027.2,4901522,7.39,975
+LinkedIn,492.69,471507,285.88,50.6,48425,24.88,23810,4996.59,4781737,7.54,957
+TikTok,506.38,527645,291.21,50.67,52797,24.94,25985,5178.56,5396061,7.67,1042
+Twitter,499.63,515619,287.31,49.67,51256,25.42,26232,5037.99,5199204,7.5,1032

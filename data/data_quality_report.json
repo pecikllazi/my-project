@@ -1,0 +1,26 @@
+{
+  "users": {
+    "total_records": 1000,
+    "missing_emails": "0",
+    "duplicate_usernames": "13",
+    "age_range": "18-65"
+  },
+  "posts": {
+    "total_records": 5000,
+    "platforms": 5,
+    "content_types": 5,
+    "date_range": "2025-08-29 21:00:27.968476 to 2025-09-28 20:49:51.647356"
+  },
+  "interactions": {
+    "total_records": 15000,
+    "unique_users": 1000,
+    "unique_posts": 4744,
+    "interaction_types": [
+      "share",
+      "click",
+      "comment",
+      "like",
+      "view"
+    ]
+  }
+}
